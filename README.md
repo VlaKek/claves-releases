@@ -17,8 +17,8 @@ The builds are not signed by Apple or Microsoft yet, so each system warns before
 - **Windows 10 and 11:** run the `-setup.exe`. It installs Claves for your user only. If SmartScreen stops
   it, press More info, then Run anyway.
 - **Linux (x86-64):** `sudo apt install ./<file>.deb` (Debian, Ubuntu), `sudo dnf install ./<file>.rpm`
-  (Fedora), or make the `.AppImage` executable and run it. Claves keeps keys only in a Secret Service
-  (GNOME Keyring or KWallet).
+  (Fedora), `sudo pacman -U ./<file>.pkg.tar.zst` (Arch), or make the `.AppImage`
+  executable and run it. Claves keeps keys only in a Secret Service (GNOME Keyring or KWallet).
 
 After that, Claves updates itself: once a day it checks this page, and a new version installs after your
 click, only when it is signed with Claves's key.
@@ -53,8 +53,8 @@ Claves — приложение для ваших проектов: ботов, 
 - **Windows 10 и 11:** запустите `-setup.exe`. Он ставит Claves только для вашего пользователя. Если
   SmartScreen остановит запуск, нажмите «Подробнее», затем «Выполнить в любом случае».
 - **Linux (x86-64):** `sudo apt install ./<файл>.deb` (Debian, Ubuntu), `sudo dnf install ./<файл>.rpm`
-  (Fedora) или сделайте `.AppImage` исполняемым и запустите. Ключи Claves хранит только в Secret Service
-  (GNOME Keyring или KWallet).
+  (Fedora), `sudo pacman -U ./<файл>.pkg.tar.zst` (Arch) или сделайте `.AppImage`
+  исполняемым и запустите. Ключи Claves хранит только в Secret Service (GNOME Keyring или KWallet).
 
 Дальше Claves обновляется сам: раз в день проверяет эту страницу, а новая версия ставится после вашего
 нажатия и только если подписана ключом Claves.
