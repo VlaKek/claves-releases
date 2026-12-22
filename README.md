@@ -25,7 +25,9 @@ click, only when it is signed with Claves's key.
 
 ## License
 
-Claves is free to use, at home or at work; its source code is closed. The terms are in `LICENSE.txt` on
+Claves is free for individuals; its source code is closed. Companies and other organizations need an extended
+license, also when their staff use Claves in their work:
+[contact the author](https://github.com/VlaKek/claves-releases/issues). The terms are in `LICENSE.txt` on
 each release's page (in Russian, `LICENSE.ru.txt`) and in Claves itself: Settings, About, License.
 
 ## Security
@@ -61,7 +63,9 @@ Claves — приложение для ваших проектов: ботов, 
 
 ## Лицензия
 
-Claves бесплатен — и для себя, и для работы; его исходный код закрыт. Условия — в `LICENSE.txt` на странице
+Claves бесплатен для физических лиц; его исходный код закрыт. Компаниям и другим организациям нужна расширенная
+лицензия, в том числе для работы их сотрудников:
+[свяжитесь с автором](https://github.com/VlaKek/claves-releases/issues). Условия — в `LICENSE.txt` на странице
 каждого релиза (по-русски — `LICENSE.ru.txt`) и в самом Claves: «Настройки» → «О Claves» → «Лицензия».
 
 ## Безопасность
