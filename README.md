@@ -11,7 +11,7 @@ project an interface of its own. No account, no Claves servers, no telemetry.
 
 The builds are not signed by Apple or Microsoft yet, so each system warns before the first start.
 
-- **macOS 13 or later** (Apple Silicon and Intel): open the `.dmg` and drag Claves to Applications. Open
+- **macOS 13.3 or later** (Apple Silicon and Intel): open the `.dmg` and drag Claves to Applications. Open
   Claves; when macOS says it cannot check the developer, press Done. Then open System Settings, Privacy &
   Security, and press "Open Anyway" next to Claves.
 - **Windows 10 and 11:** run the `-setup.exe`. It installs Claves for your user only. If SmartScreen stops
@@ -47,7 +47,7 @@ Claves — приложение для ваших проектов: ботов, 
 
 Сборки пока не подписаны у Apple и Microsoft, поэтому при первом запуске система предупреждает.
 
-- **macOS 13 и новее** (Apple Silicon и Intel): откройте `.dmg` и перетащите Claves в «Программы».
+- **macOS 13.3 и новее** (Apple Silicon и Intel): откройте `.dmg` и перетащите Claves в «Программы».
   Откройте Claves; когда macOS скажет, что не может проверить разработчика, нажмите «Готово». Затем
   «Системные настройки», «Конфиденциальность и безопасность», «Всё равно открыть» рядом с Claves.
 - **Windows 10 и 11:** запустите `-setup.exe`. Он ставит Claves только для вашего пользователя. Если
