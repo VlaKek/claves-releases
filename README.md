@@ -1,73 +1,111 @@
-# Claves releases
+**English** · [Русский](README.ru.md)
 
-Builds of Claves for macOS, Windows and Linux, and the file every Claves reads to find a new version.
-Download from the [latest release](https://github.com/VlaKek/claves-releases/releases/latest).
+<div align="center">
 
-Claves is a desktop app for your projects: bots, sites, scripts, any folder or repository. It shows each
-project on screens of its own, runs its commands when you say yes, and lets an AI of your choice make each
-project an interface of its own. No account, no Claves servers, no telemetry.
+<img src="images/icon.png" width="96" alt="">
+
+# Claves
+
+**One workspace. Infinite interfaces.**
+
+A desktop app that gives each of your projects a screen of its own:<br>a bot, a site, a server, any folder of scripts.
+
+| macOS | Windows | Linux |
+|:---:|:---:|:---:|
+| **[Download](https://github.com/VlaKek/claves-releases/releases/latest/download/Claves_macOS.dmg)** | **[Download](https://github.com/VlaKek/claves-releases/releases/latest/download/Claves_Windows-setup.exe)** | **[Choose a package](#linux)** |
+| 13.3 or newer | 10 and 11, 64-bit | x86-64 |
+
+<sub>Free for individuals. Organizations need an [extended license](#license).<br>The source code is closed: this page is for downloads and bug reports.</sub>
+
+</div>
+
+<p align="center"><img src="images/radio.en.png" width="840" alt="Claves with a night radio: the night's broadcast drawn as a record, the track that plays now and requests from listeners"></p>
+<p align="center">
+<a href="images/game-server.en.png"><img src="images/game-server.en.png" width="49%" alt="Claves with a game server: its island with the players on it, the load of the server and its last events"></a>
+<a href="images/mountain-hut.en.png"><img src="images/mountain-hut.en.png" width="49%" alt="Claves with a mountain hut: every bed for every night of the season as a dot, and today's guests, wind and stores"></a>
+</p>
+<p align="center"><sub>One app, three made-up projects: a night radio, a game server and a mountain hut.<br>The record and the island are custom blocks, code that an agent writes for one project. They work on macOS only for now.<br>The hut is made of Claves's own blocks, which work on every system.</sub></p>
+
+## What it does
+
+- **A screen for each project.** Its numbers, its last runs and the buttons it needs, in a look made for it.
+- **Designed by an AI, checked by Claves.** Ask for a new screen in plain words. Claves checks the design before it
+  shows it and keeps the earlier ones, so you can go back.
+- **Nothing runs without your yes.** A folder runs nothing until you trust it. You see each command in full, and it
+  runs only after you allow it.
+- **Your AI, or none.** Connect Anthropic, OpenAI, Google Gemini or OpenRouter with your own key, or Ollama without one,
+  and set a daily spending limit. Claude Code, Codex and other agents connect over MCP: at first they can only read your
+  projects, and you set their rights in each one.
+- **On a schedule.** Turn on a project's tasks, and your system runs them even while Claves is closed.
+
+<p align="center">
+<a href="images/command.en.png"><img src="images/command.en.png" width="49%" alt="A question before a command: it shows the exact command and the buttons Cancel and Go ahead"></a>
+<a href="images/agent.en.png"><img src="images/agent.en.png" width="49%" alt="A question about a new design that Claude Code proposes for a project"></a>
+</p>
+<p align="center"><sub>The question before a command, and the one before an agent's new design.</sub></p>
 
 ## Install
 
-The builds are not signed by Apple or Microsoft yet, so each system warns before the first start.
+Claves is not signed by Apple or Microsoft yet, so your system asks you to confirm the first start. Download it only
+from this page. After that it updates itself: it checks for a new version when it starts and then once a day, and
+installs it only after your click.
 
-- **macOS 13.3 or later** (Apple Silicon and Intel): open the `.dmg` and drag Claves to Applications. Open
-  Claves; when macOS says it cannot check the developer, press Done. Then open System Settings, Privacy &
-  Security, and press "Open Anyway" next to Claves.
-- **Windows 10 and 11:** run the `-setup.exe`. It installs Claves for your user only. If SmartScreen stops
-  it, press More info, then Run anyway.
-- **Linux (x86-64):** `sudo apt install ./<file>.deb` (Debian, Ubuntu), `sudo dnf install ./<file>.rpm`
-  (Fedora), `sudo pacman -U ./<file>.pkg.tar.zst` (Arch), or make the `.AppImage`
-  executable and run it. Claves keeps keys only in a Secret Service (GNOME Keyring or KWallet).
+### macOS
 
-After that, Claves updates itself: once a day it checks this page, and a new version installs after your
-click, only when it is signed with Claves's key.
+1. Open `Claves_macOS.dmg` and drag Claves to Applications.
+2. Open Claves. macOS says it could not check the app: press **Done**.
+3. Open System Settings, then Privacy & Security, scroll down, press **Open Anyway** next to Claves and confirm with your
+   password or Touch ID. From then on it opens normally.
+
+It runs on Apple Silicon and Intel. No Open Anyway button? Open Claves once more, then look in Privacy & Security
+again. [Apple's page about it](https://support.apple.com/guide/mac-help/mh40616/mac).
+
+### Windows
+
+1. Run `Claves_Windows-setup.exe`. It installs Claves for your user only, without administrator rights. If Edge holds the
+   download back, press **…** next to it, then **Keep**, **Show more**, **Keep anyway**.
+2. If a blue window says "Windows protected your PC", press **More info**, then **Run anyway**.
+
+No Run anyway button? Then Smart App Control or your organization's rules block unsigned apps on that computer,
+so Claves does not open there yet.
+
+### Linux
+
+- Debian, Ubuntu: [`.deb`](https://github.com/VlaKek/claves-releases/releases/latest/download/Claves_Linux.deb), `sudo apt install ./Claves_Linux.deb`
+- Fedora: [`.rpm`](https://github.com/VlaKek/claves-releases/releases/latest/download/Claves_Linux.rpm), `sudo dnf install ./Claves_Linux.rpm`
+- Arch, Manjaro: [`.pkg.tar.zst`](https://github.com/VlaKek/claves-releases/releases/latest/download/Claves_Linux.pkg.tar.zst), `sudo pacman -U ./Claves_Linux.pkg.tar.zst`
+- Any other: [`.AppImage`](https://github.com/VlaKek/claves-releases/releases/latest/download/Claves_Linux.AppImage), `chmod +x Claves_Linux.AppImage`, then run it
+
+Claves saves keys only in a Secret Service (GNOME Keyring or KWallet).
+
+## First steps
+
+1. Press **See the demo**: a shop with made-up data that runs nothing.
+2. Open the menu with the project's name, top left. Press **Open a folder…** and pick a project of yours, or
+   **New project…** and choose the "Bot" template.
+3. In the same menu, open **Agents** and turn on **Propose designs**. In Settings, add an AI provider for the assistant
+   or connect your own agent. Then ask for a screen for your project.
+
+## Privacy
+
+- No account, no Claves servers, no telemetry. Projects, settings and keys stay on your computer.
+- Keys live in the system's own keychain. Claves never shows a saved key again.
+- If you use an AI, what it reads goes to its provider. The Privacy section of Settings lists everything that
+  leaves your computer.
 
 ## License
 
-Claves is free for individuals; its source code is closed. Companies and other organizations need an extended
-license, also when their staff use Claves in their work:
-[contact the author](https://github.com/VlaKek/claves-releases/issues). The terms are in `LICENSE.txt` on
-each release's page (in Russian, `LICENSE.ru.txt`) and in Claves itself: Settings, About, License.
+| Who | Terms |
+|---|---|
+| Individuals and the self-employed | Free, also for projects you earn money with |
+| Companies, businesses with employees and other organizations, also when their staff use Claves in their work | [Extended license from the author](https://github.com/VlaKek/claves-releases/issues/new?template=license.yml) |
 
-## Security
+The full text: [English](https://github.com/VlaKek/claves-releases/releases/latest/download/LICENSE.txt),
+[Russian](https://github.com/VlaKek/claves-releases/releases/latest/download/LICENSE.ru.txt).
 
-Please report a security problem privately: the Security tab of this repository, "Report a vulnerability".
+## Help
 
----
-
-# Релизы Claves
-
-Сборки Claves для macOS, Windows и Linux и файл, по которому каждый Claves находит новую версию. Скачать —
-в [последнем релизе](https://github.com/VlaKek/claves-releases/releases/latest).
-
-Claves — приложение для ваших проектов: ботов, сайтов, скриптов, любых папок и репозиториев. Оно показывает
-каждый проект на его собственных экранах, выполняет его команды после вашего «да» и даёт выбранному вами ИИ
-сделать каждому проекту свой интерфейс. Без регистрации, без серверов Claves, без телеметрии.
-
-## Установка
-
-Сборки пока не подписаны у Apple и Microsoft, поэтому при первом запуске система предупреждает.
-
-- **macOS 13.3 и новее** (Apple Silicon и Intel): откройте `.dmg` и перетащите Claves в «Программы».
-  Откройте Claves; когда macOS скажет, что не может проверить разработчика, нажмите «Готово». Затем
-  «Системные настройки», «Конфиденциальность и безопасность», «Всё равно открыть» рядом с Claves.
-- **Windows 10 и 11:** запустите `-setup.exe`. Он ставит Claves только для вашего пользователя. Если
-  SmartScreen остановит запуск, нажмите «Подробнее», затем «Выполнить в любом случае».
-- **Linux (x86-64):** `sudo apt install ./<файл>.deb` (Debian, Ubuntu), `sudo dnf install ./<файл>.rpm`
-  (Fedora), `sudo pacman -U ./<файл>.pkg.tar.zst` (Arch) или сделайте `.AppImage`
-  исполняемым и запустите. Ключи Claves хранит только в Secret Service (GNOME Keyring или KWallet).
-
-Дальше Claves обновляется сам: раз в день проверяет эту страницу, а новая версия ставится после вашего
-нажатия и только если подписана ключом Claves.
-
-## Лицензия
-
-Claves бесплатен для физических лиц; его исходный код закрыт. Компаниям и другим организациям нужна расширенная
-лицензия, в том числе для работы их сотрудников:
-[свяжитесь с автором](https://github.com/VlaKek/claves-releases/issues). Условия — в `LICENSE.txt` на странице
-каждого релиза (по-русски — `LICENSE.ru.txt`) и в самом Claves: «Настройки» → «О Claves» → «Лицензия».
-
-## Безопасность
-
-О проблеме безопасности сообщайте закрыто: вкладка Security этого репозитория, «Report a vulnerability».
+[Report a bug](https://github.com/VlaKek/claves-releases/issues/new?template=bug.yml) or
+[suggest an idea](https://github.com/VlaKek/claves-releases/issues/new?template=idea.yml), in English or Russian. Please
+report a security problem [privately](https://github.com/VlaKek/claves-releases/security/advisories/new). GitHub asks you
+to sign in for each of these.

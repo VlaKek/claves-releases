@@ -1,0 +1,30 @@
+name: Bug / Ошибка
+description: Something in Claves does not work. / Что-то в Claves не работает.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Write in English or Russian. Everyone can read this page: leave out keys, passwords, addresses and private data.
+        Пишите по-английски или по-русски. Эту страницу видят все: не вставляйте ключи, пароли, адреса и личные данные.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect? / Что случилось и чего вы ждали?
+      description: The steps that lead to it help most. A picture can be dropped here. / Лучше всего опишите по шагам, как это получилось. Сюда можно перетащить картинку.
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: System / Система
+      options: [macOS, Windows, Linux]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version of Claves / Версия Claves
+      description: Settings, About. If Claves does not open, write "latest". / «Настройки», «О Claves». Если Claves не открывается, напишите «последняя».
+    validations:
+      required: true

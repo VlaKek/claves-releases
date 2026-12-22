@@ -1,0 +1,17 @@
+name: License for an organization / Лицензия для организации
+description: Companies and other organizations need an extended license. / Компаниям и другим организациям нужна расширенная лицензия.
+title: "License: "
+labels: [license]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Everyone can read this page: leave out prices, contracts and private contacts. The author answers here, and you agree on where to talk further.
+        Эту страницу видят все: не пишите здесь цены, договоры и личные контакты. Автор ответит здесь, и вы договоритесь, где продолжить.
+  - type: textarea
+    id: who
+    attributes:
+      label: Who will use Claves, and for what? / Кто и для чего будет пользоваться Claves?
+      description: The kind of organization and roughly how many people. / Какая это организация и сколько примерно людей.
+    validations:
+      required: true

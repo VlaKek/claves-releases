@@ -1,0 +1,11 @@
+name: Idea / Идея
+description: What Claves could do better. / Что Claves мог бы делать лучше.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What do you want to do, and what is in the way? / Что вы хотите сделать и что мешает?
+      description: English or Russian. Everyone can read this page. / По-английски или по-русски. Эту страницу видят все.
+    validations:
+      required: true
