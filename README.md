@@ -24,7 +24,7 @@ A desktop app that gives each of your projects a screen of its own:<br>a bot, a 
 <a href="images/game-server.en.png"><img src="images/game-server.en.png" width="49%" alt="Claves with a game server: its island with the players on it, the load of the server and its last events"></a>
 <a href="images/mountain-hut.en.png"><img src="images/mountain-hut.en.png" width="49%" alt="Claves with a mountain hut: every bed for every night of the season as a dot, and today's guests, wind and stores"></a>
 </p>
-<p align="center"><sub>One app, three made-up projects: a night radio, a game server and a mountain hut.<br>The record and the island are custom blocks, code that an agent writes for one project. They work on macOS only for now.<br>The hut is made of Claves's own blocks, which work on every system.</sub></p>
+<p align="center"><sub>One app, three made-up projects: a night radio, a game server and a mountain hut.<br>The record and the island are custom blocks, code that an agent writes for one project.<br>The hut is made of Claves's own blocks.</sub></p>
 
 ## What it does
 
