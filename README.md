@@ -88,6 +88,9 @@ Claves saves keys only in a Secret Service (GNOME Keyring or KWallet).
 3. In the same menu, open **Agents** and turn on **Propose designs**. In Settings, add an AI provider for the assistant
    or connect your own agent. Then ask for a screen for your project.
 
+**[The user guide](docs/guide.en.md)** goes through all of it, with [a screen for your project, step by step](docs/guide.en.md#a-screen-for-your-project-step-by-step). Connecting Claude Code,
+Codex and other agents, their tools and rights: **[Agents](docs/agents.en.md)**.
+
 ## Privacy
 
 - No account, no Claves servers, no telemetry. Projects, settings and keys stay on your computer.
@@ -107,6 +110,7 @@ The full text: [English](https://github.com/VlaKek/claves-releases/releases/late
 
 ## Help
 
+The answer may already be in the [user guide](docs/guide.en.md).
 [Report a bug](https://github.com/VlaKek/claves-releases/issues/new?template=bug.yml) or
 [suggest an idea](https://github.com/VlaKek/claves-releases/issues/new?template=idea.yml), in English or Russian. Please
 report a security problem [privately](https://github.com/VlaKek/claves-releases/security/advisories/new). GitHub asks you

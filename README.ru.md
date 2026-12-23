@@ -19,6 +19,8 @@
 
 </div>
 
+https://github.com/user-attachments/assets/7d2dcdb6-120b-42f4-8f4d-5cc566ed2a2f
+
 <p align="center"><img src="images/radio.ru.png" width="840" alt="Claves с ночным радио: эфир этой ночи нарисован пластинкой, рядом трек, который играет сейчас, и заявки слушателей"></p>
 <p align="center">
 <a href="images/game-server.ru.png"><img src="images/game-server.ru.png" width="49%" alt="Claves с игровым сервером: его остров с игроками, нагрузка сервера и последние события"></a>
@@ -88,6 +90,10 @@
 3. В том же меню откройте **«Агенты»** и включите **«Предлагать дизайн»**. В «Настройках» добавьте ИИ-провайдера для
    ассистента или подключите своего агента. Затем попросите сделать экран для проекта.
 
+Всё это подробно описано в **[руководстве](docs/guide.ru.md)**, там же [экран для вашего проекта по
+шагам](docs/guide.ru.md#экран-для-вашего-проекта-по-шагам). Как подключить Claude Code, Codex и других агентов, их
+инструменты и права: **[Агенты](docs/agents.ru.md)**.
+
 ## Конфиденциальность
 
 - Без регистрации, без серверов Claves, без телеметрии. Проекты, настройки и ключи остаются на вашем компьютере.
@@ -107,6 +113,7 @@
 
 ## Помощь
 
+Сначала загляните в [руководство](docs/guide.ru.md): ответ может быть там.
 [Сообщите об ошибке](https://github.com/VlaKek/claves-releases/issues/new?template=bug.yml) или
 [предложите идею](https://github.com/VlaKek/claves-releases/issues/new?template=idea.yml), по-русски или по-английски. О
 проблеме безопасности сообщите [закрыто](https://github.com/VlaKek/claves-releases/security/advisories/new). Для всего
