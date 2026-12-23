@@ -19,6 +19,8 @@ A desktop app that gives each of your projects a screen of its own:<br>a bot, a 
 
 </div>
 
+https://github.com/user-attachments/assets/a4166663-1f70-4b1f-a758-fa2060d0c1f9
+
 <p align="center"><img src="images/radio.en.png" width="840" alt="Claves with a night radio: the night's broadcast drawn as a record, the track that plays now and requests from listeners"></p>
 <p align="center">
 <a href="images/game-server.en.png"><img src="images/game-server.en.png" width="49%" alt="Claves with a game server: its island with the players on it, the load of the server and its last events"></a>
