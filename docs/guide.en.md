@@ -48,6 +48,11 @@ Claves is not signed by Apple or Microsoft yet, so each system warns you the fir
 
 Claves keeps keys in the system keychain, on Linux the Secret Service (GNOME Keyring or KWallet). Without one
 Claves saves no keys and never writes them as plain text. Install one, then add the keys again.
+Settings, Saved keys lists every saved key: whose it is and whether the system gave it to Claves, without the key itself.
+After Claves updates, macOS may ask whether it can have a key: press "Always Allow". If access was not given, "Check
+access" in the same place makes macOS ask again. Copy puts the key on the clipboard without showing it; after a minute,
+or when you quit, Claves clears it, unless you copied something else. It does not go to your iPhone or other Apple
+devices over Universal Clipboard.
 
 ## First start
 
